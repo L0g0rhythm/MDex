@@ -62,7 +62,7 @@ numpy==2.4.2
 onnxruntime==1.24.3
 opencv-python-headless==4.13.0.92
 packaging==26.0
-pillow==12.1.1
+pillow==12.2.0
 pluggy==1.6.0
 preshed==3.0.12
 protobuf==7.34.0
